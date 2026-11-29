@@ -9,6 +9,13 @@ Alpha, the Flight Deck Suite, Hot Mic and the portfolio site have their own repo
 next and every pending to-do) and the latest file in `docs/handoffs/`, if any (its confirmed answers at the top
 override older notes). The work lives in a Claude project named **MS 3-D** (`docs/CLAUDE-PROJECT-SETUP.md`).
 
+**Gallery:** after every push that changes a design, GitHub checks every design and publishes a list and a picture of
+each with GitHub Pages (`.github/workflows/gallery.yml`, `dev/gallery/`). The developer's portfolio reads
+`https://mcsyme11-byte.github.io/3D-Printing-Files/gallery/index.json` and shows the designs on its 3D prints page,
+so a pushed design is public a minute or two later. This repository is the master copy of `dev/gallery/`; the list's
+format, the picture sizes, the file names and the look of the pictures change only with a hand-off to the portfolio
+chat, and a change to the look starts as a mock-up the developer approves.
+
 **Project Record:** `docs/MS 3D Printing - Project Record.pdf` is the whole project as one PDF, built from the
 repository by `docs/record/` (see its README). **GitHub rebuilds it automatically**
 (`.github/workflows/project-record.yml`) after every push to main and commits it as "Project Record rebuilt
@@ -26,6 +33,12 @@ current. Only the PDF goes on GitHub, no `.docx`.
 - **One folder per design:** copy `designs/_template/` to `designs/<design-name>/` (lowercase, hyphens). Keep
   `source/`, `print/` and `images/` separate. Ship a print-ready `.3mf` (or `.stl`) and the editable source (OpenSCAD
   or Python/CadQuery preferred), and fill in the design's README, including the print-settings table.
+- **Every design has a `design.json`** (fields and limits in `dev/gallery/build_gallery.py`; the example is in
+  `designs/_template/`). `"status": "printed"` only once the part has really been printed; `"show": false` for test
+  pieces, which never go on the portfolio. The folder name becomes the picture's name and link, so it does not change
+  once a design is published. **Before every push that adds or changes a design,** run
+  `python3 dev/gallery/build_gallery.py --check`, and look at the picture
+  (`python3 dev/gallery/render_design.py <model> <out.webp>`) before the design's first push.
 - **Printer limits, checked for every part:** it fits 256 × 256 × 256 mm; walls are at least 0.8 mm; no unsupported
   overhang past about 45° unless supports are noted; fitted parts have 0.2–0.3 mm clearance per side. A part that
   misses one is not ready to print.
@@ -51,6 +64,18 @@ current. Only the PDF goes on GitHub, no `.docx`.
   saying which formula or step to use in which situation.
 - **Units:** millimetres for dimensions, grams for filament, hours and minutes for print time.
 
+## Chats
+
+The work is split into two chats in the MS 3-D project (decided Nov 29, 2026; the text is in
+`docs/CLAUDE-PROJECT-SETUP.md`). A chat changes only what it owns and writes work for the other into a hand-off
+(`docs/handoffs/`, `YYYY-MM-DD - <chat> - <topic>.md`, with hyphens for slashes). Roadmap, change log and history
+are shared.
+
+| Chat | Owns |
+|---|---|
+| **Files/Repo** | The repository itself: structure, `CLAUDE.md`, `README.md`, roadmap, change log, history, project notes, the Project Record builder, the wording check, the gallery tools, the licence, `brand/` and hand-offs with other projects |
+| **Designs** | Each design's folder in `designs/` (source, print file, images, README, `design.json`), and the design's line in the README's Designs table and in the record's `PARTS` |
+
 ## Writing style
 
 Documents, commit messages and comments are neutral, professional project documentation, not conversation: "the
@@ -62,9 +87,9 @@ every push.
 ## Folders
 
 ```
-designs/            one folder per design (source/, print/, images/, README.md); _template/ to copy
+designs/            one folder per design (source/, print/, images/, README.md, design.json); _template/ to copy
 docs/               ROADMAP, HISTORY, PROJECT-NOTES, CLAUDE-PROJECT-SETUP, handoffs/, record/, the Project Record PDF
 brand/              the mission patch (master copy): patch/, export/, build_ms3d_patch.py
-dev/check_wording.py
-.github/workflows/  project-record.yml
+dev/                check_wording.py; gallery/ (build_gallery.py, render_design.py)
+.github/workflows/  project-record.yml, gallery.yml
 ```

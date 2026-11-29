@@ -26,6 +26,10 @@ DESCRIBED = {
     ".github/workflows/project-record.yml": "GitHub Actions: runs the wording check and rebuilds the Project Record after every push",
     ".gitignore": "Files Git leaves out (sliced G-code, temporary record builds, backups)",
     ".gitattributes": "Line endings, and 3D files marked as binary",
+    "dev/gallery/build_gallery.py": "The gallery builder: checks every design and writes the list the portfolio reads",
+    "dev/gallery/render_design.py": "Draws a design's gallery picture from its .stl or .3mf",
+    ".github/workflows/gallery.yml": "GitHub Actions: checks and draws every design, and publishes the gallery with GitHub Pages",
+    "designs/_template/design.json": "Example design.json: the design's entry in the gallery",
 }
 
 

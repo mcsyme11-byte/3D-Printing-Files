@@ -4,6 +4,12 @@ Every change to the project's documents and designs, newest first.
 
 ## November 29, 2026
 
+- **Gallery for the portfolio's 3D prints page:** `dev/gallery/build_gallery.py`, `dev/gallery/render_design.py` and
+  `.github/workflows/gallery.yml` copied unchanged from the portfolio (commit 2a7fae2). Every design now has a
+  `design.json` (example in `designs/_template/`); GitHub checks every design, draws its picture and publishes them
+  with GitHub Pages. `_site/` added to `.gitignore`.
+- **Two chats:** the work is split into Files/Repo and Designs (`CLAUDE.md`, `docs/CLAUDE-PROJECT-SETUP.md`, which
+  now holds the project's instructions as pasted).
 - **Hand-off to the portfolio:** the patch is adopted here (commit 9abbd4d) and this repository is its master copy
   (`docs/handoffs/2026-11-29 - MS3D - patch adopted and repository format done.md`).
 - **Shared repository format:** the repository now follows the format of the developer's other projects (modelled on

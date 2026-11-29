@@ -4,6 +4,12 @@ Decisions, conventions and tools. Dated facts; newest at the top of each section
 
 ## Decisions
 
+- **Decided Nov 29, 2026:** the developer's portfolio shows every design on a 3D prints page that fills itself in.
+  After every push that changes a design, GitHub checks every design, draws its picture from its print file and
+  publishes a list and the pictures with GitHub Pages (`dev/gallery/`, `.github/workflows/gallery.yml`); the
+  portfolio reads them, with no work in the portfolio chat. The tools were copied from the portfolio (commit
+  2a7fae2), and this repository is now their master copy.
+- **Decided Nov 29, 2026:** the work is split into two chats, Files/Repo and Designs (`CLAUDE.md`, "Chats").
 - **Decided Nov 29, 2026:** designs and documents are licensed CC BY-NC 4.0 (print, share and remix with credit, not
   for sale). "MS 3D Printing", the patch and the repository's tools are not covered (`LICENSE.md`).
 - **Decided Nov 29, 2026:** the MS 3D Printing mission patch, drawn for the developer's portfolio site, is the
@@ -19,6 +25,10 @@ Decisions, conventions and tools. Dated facts; newest at the top of each section
 - **Design folders:** `designs/<design-name>/`, lowercase with hyphens, copied from `designs/_template/`:
   `source/` (OpenSCAD `.scad` or Python/CadQuery preferred; STEP accepted), `print/` (`.3mf` preferred, `.stl`
   accepted), `images/` (renders or photos), and `README.md` (what it is, files, print settings, versions).
+- **`design.json`:** every design has one: `name` (3–40 characters), `summary` (20–140 characters, one plain
+  sentence), `status` (`designed`, or `printed` only once it has really been printed), `date`, `version` and `model`
+  (the `.3mf` or `.stl` to draw); optional `show` (`false` for test pieces), `turn` (90, 180 or 270), `filament`,
+  `layer_mm` and `print_time`. Folders starting with "_" are left out of the gallery.
 - **Versions:** a design's README lists its versions (v1, v2…); file names may carry the version when several are
   kept side by side.
 - **Printer limits** (Bambu Lab A1): 256 × 256 × 256 mm build volume, 0.4 mm nozzle, 0.20 mm default layer height,
@@ -33,7 +43,8 @@ Decisions, conventions and tools. Dated facts; newest at the top of each section
 |---|---|
 | Bambu Studio | Slicing and sending prints to the A1 |
 | OpenSCAD, or Python with CadQuery | Editable, parametric design source |
-| GitHub Actions | The wording check and the Project Record, after every push |
+| GitHub Actions | The wording check and the Project Record, after every push; the gallery, after every design change |
+| GitHub Pages | Publishes the gallery's list and pictures for the portfolio |
 
 ## Declined ideas
 

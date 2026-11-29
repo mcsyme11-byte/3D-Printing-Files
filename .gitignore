@@ -23,3 +23,6 @@ desktop.ini
 # Temporary record builds
 *.docx
 ~$*
+
+# Gallery build output (published by GitHub Pages, never committed)
+_site/

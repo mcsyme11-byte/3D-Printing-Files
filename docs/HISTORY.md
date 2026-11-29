@@ -16,5 +16,12 @@ notes and hand-offs, a wording check, and a Project Record that GitHub rebuilds 
 mission patch drawn for the portfolio site (a print head's nozzle over a layered block, "MS 3D PRINTING" on the ring)
 was adopted as the logo, with `brand/` as its master copy. The designs and documents were licensed CC BY-NC 4.0.
 
+## November 29, 2026 — the gallery
+
+The developer's portfolio added a 3D prints page that fills itself in. The tools behind it moved here: after every
+push that changes a design, GitHub checks each design, draws its picture in the shared navy and brass, and publishes
+them for the portfolio to read. The work was split into two chats the same day: Files/Repo for the repository, and
+Designs for the designs themselves.
+
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

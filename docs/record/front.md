@@ -27,7 +27,8 @@ update**, so it always matches the repository. Each chapter names the repository
 | **Printer** | Bambu Lab A1: 256 × 256 × 256 mm, 0.4 mm nozzle |
 | **Default material** | PLA, 0.20 mm layers |
 | **Designs** | None yet |
-| **Each design has** | Editable source, a print-ready `.3mf` or `.stl`, images, and a README with print settings |
+| **Each design has** | Editable source, a print-ready `.3mf` or `.stl`, images, a README with print settings, and a `design.json` for the gallery |
+| **Shown on** | The developer's portfolio, 3D prints page (mcsyme11-byte.github.io/prints/) |
 
 # Where things stand
 
@@ -35,6 +36,8 @@ update**, so it always matches the repository. Each chapter names the repository
   projects: change log, roadmap, history, project notes, hand-offs, the wording check and this record.
 - **Nov 29, 2026:** the MS 3D Printing mission patch was adopted as the logo (`brand/`), and the designs and documents
   were licensed CC BY-NC 4.0.
+- **Nov 29, 2026:** the gallery was added: GitHub checks every design and publishes its picture for the portfolio's
+  3D prints page. The work was split into two chats, Files/Repo and Designs.
 - **Next:** the first design.
 
 # How the work is done

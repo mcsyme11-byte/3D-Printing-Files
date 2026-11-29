@@ -4,7 +4,8 @@
 
 **Print-ready designs for the Bambu Lab A1, by Malcolm Syme.** Each design comes with its editable source, a
 print-ready file and the settings it was printed with, and is checked against the printer's limits before it is
-added.
+added. Every design is also shown on the developer's portfolio, on the
+[3D prints page](https://mcsyme11-byte.github.io/prints/), a minute or two after it is pushed.
 
 ## Designs
 
@@ -29,7 +30,8 @@ added.
 | Path | What it is |
 |---|---|
 | [`designs/`](designs/) | One folder per design: `source/`, `print/`, `images/` and a README with print settings |
-| [`designs/_template/`](designs/_template/) | The folder to copy for a new design |
+| [`designs/_template/`](designs/_template/) | The folder to copy for a new design, with an example `design.json` |
+| [`dev/gallery/`](dev/gallery/) | Checks every design and draws its picture for the portfolio's gallery |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | Everything still to do |
 | [`docs/HISTORY.md`](docs/HISTORY.md) | How the project came about |
 | [`docs/PROJECT-NOTES.md`](docs/PROJECT-NOTES.md) | Decisions, conventions and tools |
@@ -43,9 +45,11 @@ added.
    `designs/cable-clip/`).
 2. Put the editable source in `source/` (OpenSCAD or Python/CadQuery preferred, STEP accepted) and the print-ready
    `.3mf` or `.stl` in `print/`.
-3. Fill in the design's `README.md`, including the print-settings table.
+3. Fill in the design's `README.md`, including the print-settings table, and its `design.json` (name, summary,
+   status, date, version and the print file to draw).
 4. Check the part fits the build plate, has walls of at least 0.8 mm and no unsupported overhang past about 45°.
-5. Commit with a short message such as `Add cable-clip v1`.
+5. Run `python3 dev/gallery/build_gallery.py --check`.
+6. Commit with a short message such as `Add cable-clip v1`.
 
 ## Licence
 

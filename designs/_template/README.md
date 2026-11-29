@@ -8,6 +8,7 @@ Short description of what this part is and what it's for.
 |---|---|
 | `source/<name>.scad` | Editable source |
 | `print/<name>.3mf` | Print-ready plate for Bambu Studio |
+| `design.json` | The design's entry in the portfolio's gallery |
 
 ## Print settings (Bambu Lab A1)
 

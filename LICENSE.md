@@ -20,7 +20,8 @@ The full legal code is at https://creativecommons.org/licenses/by-nc/4.0/legalco
 
 - **The name and the patch:** "MS 3D Printing" and its mission patch (`brand/`) are marks of Malcolm Syme. They may
   not be used to suggest endorsement, or on derived designs, without written permission.
-- **The tools:** the scripts and workflow in `dev/`, `docs/record/`, `brand/build_ms3d_patch.py` and `.github/`
+- **The tools:** the scripts and workflows in `dev/` (including the gallery tools in `dev/gallery/`), `docs/record/`,
+  `brand/build_ms3d_patch.py` and `.github/`
   remain all rights reserved. They may be read, but not copied or reused without written permission.
 - **The Gelasio font**, used to outline the patch's lettering, is under the SIL Open Font License.
 

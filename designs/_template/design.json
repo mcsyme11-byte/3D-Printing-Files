@@ -1,0 +1,11 @@
+{
+  "name": "Cable clip",
+  "summary": "A clip that holds two cables to the edge of a desk.",
+  "status": "designed",
+  "date": "2026-11-29",
+  "version": "v1",
+  "model": "print/cable-clip.3mf",
+  "filament": "PLA",
+  "layer_mm": 0.2,
+  "print_time": "1 h 20 min"
+}
