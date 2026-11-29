@@ -1,0 +1,21 @@
+# Slicer output (regenerate from the .3mf instead of storing)
+*.gcode
+*.gcode.3mf
+*.bgcode
+
+# Backups / temp files
+*.bak
+*.tmp
+*~
+*.scad.bak
+*.FCStd1
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

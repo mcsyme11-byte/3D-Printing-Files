@@ -1,0 +1,12 @@
+# Normalise text line endings
+* text=auto
+
+# 3D / print files are binary — never diff or merge them as text
+*.stl  binary
+*.3mf  binary
+*.step binary
+*.stp  binary
+*.f3d  binary
+*.obj  binary
+*.png  binary
+*.jpg  binary
