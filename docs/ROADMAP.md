@@ -26,8 +26,8 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 
 ## Designs
 
-- [ ] **Mini table: print details.** Add the filament used, the print time and grams to its README and
-  `design.json`, and a photo of the print to `images/`, when the developer has them (Designs).
+- [ ] **Mini table: the rest of the print details.** The filament's weight in grams for its README, and a photo of
+  the print for `images/`, when the developer has them (Designs).
 
 ## Proposals (each needs the developer's go)
 

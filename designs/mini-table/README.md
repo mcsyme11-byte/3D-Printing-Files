@@ -29,14 +29,14 @@ rewrites both print files.
 
 | Setting | Value |
 |---|---|
-| Filament | PLA or PETG |
+| Filament | Wood PLA as printed (plain PLA or PETG also suit) |
 | Nozzle | 0.4 mm |
 | Layer height | 0.20 mm |
 | Walls | 2 |
 | Infill | 15% (Bambu Studio default) |
 | Supports | **Tree (auto)**, under the foot only |
 | Orientation | Upside down, tabletop flat on the bed (as saved in the `.3mf`) |
-| Est. time / material | — |
+| Est. time / material | About 2 h (as printed) / weight not recorded |
 
 **Why supports:** printed upside down, the foot stands out about 10 mm past the curved joint as a flat ledge, which
 is past the A1's 45° limit. Tree supports catch only that ledge and snap off cleanly. Printed the right way up, the
@@ -51,7 +51,7 @@ tabletop would overhang 38 mm instead, so upside down is the better orientation.
 
 ## Versions
 
-- **v1** (Nov 29, 2026): first version; printed.
+- **v1** (Nov 29, 2026): first version; printed in wood PLA, about 2 h.
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

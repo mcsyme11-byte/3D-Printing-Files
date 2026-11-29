@@ -4,6 +4,9 @@ Every change to the project's documents and designs, newest first.
 
 ## November 29, 2026
 
+- **Mini table print details:** printed in wood PLA in about 2 h, added to its README and `design.json` (shown on the
+  portfolio's card). Hand-off from the portfolio recorded
+  (`docs/handoffs/2026-11-29 - Portfolio - first design checked.md`).
 - **First design: mini table v1** (`designs/mini-table/`): a miniature round pedestal table for a playhouse, 88.9 ×
   88.9 × 50.8 mm, one piece with 3 mm curved joints; printed upside down with tree supports under the foot. Python
   source, print-ready `.3mf`, an upright `.stl` for the gallery's picture, README with print settings and

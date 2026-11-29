@@ -5,5 +5,7 @@
   "date": "2026-11-29",
   "version": "v1",
   "model": "print/mini-table-upright.stl",
-  "layer_mm": 0.2
+  "filament": "Wood PLA",
+  "layer_mm": 0.2,
+  "print_time": "About 2 h"
 }
