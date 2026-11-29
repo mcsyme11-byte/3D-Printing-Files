@@ -4,6 +4,8 @@ Every change to the project's documents and designs, newest first.
 
 ## November 29, 2026
 
+- **Hand-off to the portfolio:** the patch is adopted here (commit 9abbd4d) and this repository is its master copy
+  (`docs/handoffs/2026-11-29 - MS3D - patch adopted and repository format done.md`).
 - **Shared repository format:** the repository now follows the format of the developer's other projects (modelled on
   Project Alpha): `CHANGELOG.md`, `LICENSE.md`, `docs/PROJECT-NOTES.md`, `docs/ROADMAP.md`, `docs/HISTORY.md`,
   `docs/CLAUDE-PROJECT-SETUP.md` and `docs/handoffs/`; `CLAUDE.md` and `README.md` rewritten to the shared shape.
