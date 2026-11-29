@@ -11,7 +11,7 @@ added. Every design is also shown on the developer's portfolio, on the
 
 | Design | What it is | Status |
 |---|---|---|
-| — | No designs yet; the first one follows | — |
+| [Mini table](designs/mini-table/) | A miniature round pedestal table for a playhouse, printed as one piece | Printed (v1) |
 
 ## Printer reference: Bambu Lab A1
 

@@ -23,5 +23,12 @@ push that changes a design, GitHub checks each design, draws its picture in the 
 them for the portfolio to read. The work was split into two chats the same day: Files/Repo for the repository, and
 Designs for the designs themselves.
 
+## November 29, 2026 — the first design
+
+The first design was a miniature round pedestal table for a playhouse, drawn by hand in inches: a 3.5 in top on a
+single post with a small round foot, 2 in tall. It was modelled as a parametric Python script, given curved joints,
+and printed upside down on the A1 with supports only under the foot. It was the first part in the repository and
+the first on the portfolio's 3D prints page.
+
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

@@ -1,0 +1,9 @@
+{
+  "name": "Mini table",
+  "summary": "A miniature round pedestal table for a playhouse, printed as one piece.",
+  "status": "printed",
+  "date": "2026-11-29",
+  "version": "v1",
+  "model": "print/mini-table-upright.stl",
+  "layer_mm": 0.2
+}

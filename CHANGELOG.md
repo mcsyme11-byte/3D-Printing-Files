@@ -4,6 +4,11 @@ Every change to the project's documents and designs, newest first.
 
 ## November 29, 2026
 
+- **First design: mini table v1** (`designs/mini-table/`): a miniature round pedestal table for a playhouse, 88.9 ×
+  88.9 × 50.8 mm, one piece with 3 mm curved joints; printed upside down with tree supports under the foot. Python
+  source, print-ready `.3mf`, an upright `.stl` for the gallery's picture, README with print settings and
+  `design.json`. Added to the README's Designs table and the Project Record. Hand-off to Files/Repo
+  (`docs/handoffs/2026-11-29 - Designs - first design mini table.md`).
 - **Gallery live:** GitHub Pages set to GitHub Actions; the first Gallery run published the empty list. Hand-off to
   the portfolio (`docs/handoffs/2026-11-29 - Files-Repo - gallery is live.md`).
 - **Gallery for the portfolio's 3D prints page:** `dev/gallery/build_gallery.py`, `dev/gallery/render_design.py` and
