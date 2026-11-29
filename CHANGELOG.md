@@ -4,6 +4,8 @@ Every change to the project's documents and designs, newest first.
 
 ## November 29, 2026
 
+- **Gallery live:** GitHub Pages set to GitHub Actions; the first Gallery run published the empty list. Hand-off to
+  the portfolio (`docs/handoffs/2026-11-29 - Files-Repo - gallery is live.md`).
 - **Gallery for the portfolio's 3D prints page:** `dev/gallery/build_gallery.py`, `dev/gallery/render_design.py` and
   `.github/workflows/gallery.yml` copied unchanged from the portfolio (commit 2a7fae2). Every design now has a
   `design.json` (example in `designs/_template/`); GitHub checks every design, draws its picture and publishes them
