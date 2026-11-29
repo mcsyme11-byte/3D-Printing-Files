@@ -19,3 +19,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Temporary record builds
+*.docx
+~$*

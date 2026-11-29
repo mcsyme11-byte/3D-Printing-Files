@@ -25,3 +25,6 @@ Short description of what this part is and what it's for.
 ## Versions
 
 - **v1** — first version.
+
+---
+© 2026 Malcolm Syme · mcsyme11@gmail.com
