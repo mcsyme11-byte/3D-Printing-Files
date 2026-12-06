@@ -1,17 +1,17 @@
 # Tree funnel
 
-A funnel for watering a Christmas tree: a wide cone over a narrow straight spout that slips into the gap between the
-trunk and the stand's rim. Three small ridges along the spout let air out of the stand as water goes in, so it does
+A funnel for watering a Christmas tree: a small cone over a long, narrow straight spout that reaches down under the
+lowest branches and slips into the gap between the trunk and the stand's rim. Three small ridges along the spout let air out of the stand as water goes in, so it does
 not back up and spill over the funnel. A tab with a hole lets it hang on the stand between waterings.
 
 ## Size
 
 | Part | Size |
 |---|---|
-| Whole funnel | 126 × 106 × 100 mm (100 mm tall; the tab adds the extra width) |
-| Mouth | 100 mm across, with a 3 mm flat lip (106 mm overall) |
-| Cone | 60 mm tall, sides at about 54° from flat |
-| Spout | 40 mm long, 14 mm across outside, 10.8 mm hole |
+| Whole funnel | 86 × 66 × 140 mm (140 mm tall; the tab adds the extra width) |
+| Mouth | 60 mm across, with a 3 mm flat lip (66 mm overall) |
+| Cone | 38 mm tall (40 mm with the lip), sides at about 59° from flat |
+| Spout | 100 mm long, 14 mm across outside, 10.8 mm hole |
 | Wall | 1.6 mm; lip and tab 2 mm |
 | Air ridges | 3, each 1.2 mm, along the spout |
 | Hanging tab | 16 mm wide, 7 mm hole |
@@ -38,20 +38,22 @@ rewrites both print files.
 | Walls | 4 (fills the 1.6 mm wall solid, so it does not leak) |
 | Infill | 15% (only the lip and tab have any) |
 | Supports | None |
-| Orientation | Upside down, lip and tab flat on the bed (as saved in the `.3mf`) |
+| Orientation | Upside down, lip and tab flat on the bed, spout standing 100 mm up (as saved in the `.3mf`) |
 | Est. time / material | — |
 
 ## Checks
 
-- Fits the build plate: 126 × 106 × 100 mm, well inside 256 × 256 × 256 mm.
+- Fits the build plate: 86 × 66 × 140 mm, well inside 256 × 256 × 256 mm.
 - Thinnest feature: the 1.2 mm air ridges; every wall is at least 0.8 mm.
-- Overhang: printed upside down, the cone leans about 36° from upright, inside the 45° limit. The only flat
+- Overhang: printed upside down, the cone leans about 31° from upright, inside the 45° limit. The only flat
   overhang is the 1.2 mm end of each air ridge, small enough to print without support.
 - The mesh is closed (watertight), so it slices cleanly.
 
 ## Versions
 
-- **v1** (Dec 6, 2026): first version.
+- **v1** (Dec 6, 2026): first version, 100 mm tall with a 40 mm spout and a 100 mm mouth; not printed.
+- **v2** (Dec 6, 2026): spout lengthened to 100 mm to reach under the lowest branches, cone reduced to a 60 mm mouth;
+  140 mm tall overall.
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

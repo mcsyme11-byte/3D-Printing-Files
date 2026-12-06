@@ -3,7 +3,7 @@
   "summary": "A funnel with a narrow spout for watering a Christmas tree stand without spilling.",
   "status": "designed",
   "date": "2026-12-06",
-  "version": "v1",
+  "version": "v2",
   "model": "print/tree-funnel-upright.stl",
   "filament": "PLA or PETG",
   "layer_mm": 0.2

@@ -11,7 +11,7 @@ added. Every design is also shown on the developer's portfolio, on the
 
 | Design | What it is | Status |
 |---|---|---|
-| [Tree funnel](designs/tree-funnel/) | A funnel with a narrow spout for watering a Christmas tree stand | Designed (v1) |
+| [Tree funnel](designs/tree-funnel/) | A funnel with a narrow spout for watering a Christmas tree stand | Designed (v2) |
 | [Mini table](designs/mini-table/) | A miniature round pedestal table for a playhouse, printed as one piece | Printed (v1) |
 
 ## Printer reference: Bambu Lab A1

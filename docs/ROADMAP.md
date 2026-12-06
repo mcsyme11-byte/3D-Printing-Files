@@ -11,7 +11,7 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
   the portfolio's 3D prints page. The gallery is live (GitHub Pages, Nov 29, 2026).
 - The work is split into two chats, Files/Repo and Designs.
 - The first design, the mini table (`designs/mini-table/`), is in and has been printed (Nov 29, 2026).
-- The second design, the tree funnel (`designs/tree-funnel/`), is designed and ready to print (Dec 6, 2026).
+- The second design, the tree funnel (`designs/tree-funnel/`), is designed and ready to print (v2, Dec 6, 2026).
 
 ## Gallery
 

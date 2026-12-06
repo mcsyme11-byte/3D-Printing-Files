@@ -1,5 +1,5 @@
 """
-Tree funnel v1: a funnel for watering a Christmas tree stand (MS 3D Printing)
+Tree funnel v2: a funnel for watering a Christmas tree stand (MS 3D Printing)
 Target printer: Bambu Lab A1, PLA or PETG.
 
 Parametric source. Needs Python 3 with numpy, trimesh and manifold3d
@@ -17,10 +17,10 @@ import numpy as np
 import trimesh
 
 # ---------------- parameters (mm) ----------------
-HEIGHT        = 100.0   # total height, spout tip to rim
-SPOUT_LEN     = 40.0
+HEIGHT        = 140.0   # total height, spout tip to rim
+SPOUT_LEN     = 100.0
 SPOUT_OD      = 14.0
-MOUTH_OD      = 100.0   # outside of the cone at the top, before the rim
+MOUTH_OD      = 60.0   # outside of the cone at the top, before the rim
 WALL          = 1.6     # measured square to the wall
 RIM_WIDTH     = 3.0     # flat lip around the mouth
 RIM_THICK     = 2.0
