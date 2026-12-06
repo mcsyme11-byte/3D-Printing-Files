@@ -1,0 +1,10 @@
+{
+  "name": "Line-work training miniatures",
+  "summary": "A 1:100 lattice tower, hook ladder and insulated platform for showing helicopter line-work ideas.",
+  "status": "designed",
+  "date": "2026-12-06",
+  "version": "v1",
+  "model": "print/line-work-scene.stl",
+  "filament": "PLA",
+  "layer_mm": 0.16
+}

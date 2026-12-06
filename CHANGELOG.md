@@ -4,6 +4,11 @@ Every change to the project's documents and designs, newest first.
 
 ## December 6, 2026
 
+- **New design: line-work training miniatures v1** (`designs/line-work-miniatures/`): a 1:100 lattice tower
+  (128 × 72 × 243.2 mm on a base plate), hook ladder A (twin J-hooks) and platform B (ladder-style deck with a line
+  hook), chosen from three versions of each; tree supports under the cross-arms and hook tips. Python source with the
+  alternatives, a `.3mf` per part and one for the set, an assembled `.stl` for the gallery's picture, README with
+  print settings and `design.json`. Added to the README's Designs table and the Project Record.
 - **Tree funnel v2 printed** and in use; marked as printed in its README, `design.json` and the README's Designs
   table.
 - **Tree funnel v2:** spout lengthened from 40 mm to 100 mm to reach under the lowest branches, cone reduced from a

@@ -11,6 +11,7 @@ added. Every design is also shown on the developer's portfolio, on the
 
 | Design | What it is | Status |
 |---|---|---|
+| [Line-work training miniatures](designs/line-work-miniatures/) | A 1:100 lattice tower, hook ladder and insulated platform for showing helicopter line-work ideas | Designed (v1) |
 | [Tree funnel](designs/tree-funnel/) | A funnel with a narrow spout for watering a Christmas tree stand | Printed (v2) |
 | [Mini table](designs/mini-table/) | A miniature round pedestal table for a playhouse, printed as one piece | Printed (v1) |
 

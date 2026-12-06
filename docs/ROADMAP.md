@@ -12,6 +12,8 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 - The work is split into two chats, Files/Repo and Designs.
 - The first design, the mini table (`designs/mini-table/`), is in and has been printed (Nov 29, 2026).
 - The second design, the tree funnel (`designs/tree-funnel/`), is printed and in use (v2, Dec 6, 2026).
+- The third design, the line-work training miniatures (`designs/line-work-miniatures/`: a 1:100 tower, hook ladder
+  and platform), is designed and ready to print (Dec 6, 2026).
 
 ## Gallery
 
@@ -27,6 +29,10 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 
 ## Designs
 
+- [ ] **Line-work miniatures: print them.** Then set `"status": "printed"` and add the filament, print times,
+  grams and a photo to the README and `design.json` (Designs).
+- [ ] **Line-work miniatures: cross-arms as separate parts** (optional, needs the developer's go): split the arms off
+  so the tower body prints without supports (Designs).
 - [ ] **Tree funnel: print details** (optional). The filament, print time and grams for its README and
   `design.json`, and a photo for `images/`, if the developer has them (Designs).
 - [ ] **Mini table: the rest of the print details.** The filament's weight in grams for its README, and a photo of

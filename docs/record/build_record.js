@@ -29,6 +29,7 @@ const PARTS = [
   { title: 'Designs', intro: 'Every print-ready design, one chapter each, with its print settings.', docs: [
     ['designs/mini-table/README.md', { title: 'Mini table' }],
     ['designs/tree-funnel/README.md', { title: 'Tree funnel' }],
+    ['designs/line-work-miniatures/README.md', { title: 'Line-work training miniatures' }],
     ['designs/_template/README.md', { title: 'The design template' }]] },
   { title: 'Repository Files', intro: 'Every file in the repository, with its size and what it is.', generated: 'sources' },
   { title: 'Decisions and Working Rules', generated: 'decisions' },
