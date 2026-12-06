@@ -41,7 +41,7 @@ chosen.
 | `print/tower.3mf` | The tower, standing on its base plate |
 | `print/hook-ladder.3mf` | Hook ladder A, flat on its face with the hooks up |
 | `print/platform.3mf` | Platform B, deck down with the hook up |
-| `print/line-work-set.3mf` | All three on one plate |
+| `print/line-work-set.3mf` | **All three on one plate, printed in one run** (recommended) |
 | `print/line-work-scene.stl` | Everything assembled, with a conductor; the gallery draws this one (not for printing) |
 | `design.json` | The design's entry in the portfolio's gallery |
 
@@ -79,7 +79,8 @@ free ends of the hooks hang in the air.
 
 ## Versions
 
-- **v1** (Dec 6, 2026): first version. Tower, hook ladder A and platform B, at 1:100.
+- **v1** (Dec 6, 2026): first version. Tower, hook ladder A and platform B, at 1:100. Every print file is laid out
+  centred on the A1's 256 × 256 mm plate, so it opens in Bambu Studio ready to print.
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

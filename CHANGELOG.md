@@ -4,6 +4,8 @@ Every change to the project's documents and designs, newest first.
 
 ## December 6, 2026
 
+- **Line-work miniatures:** every print file now opens centred on the A1's 256 × 256 mm plate;
+  `line-work-set.3mf` prints the tower, hook ladder and platform together in one run.
 - **New design: line-work training miniatures v1** (`designs/line-work-miniatures/`): a 1:100 lattice tower
   (128 × 72 × 243.2 mm on a base plate), hook ladder A (twin J-hooks) and platform B (ladder-style deck with a line
   hook), chosen from three versions of each; tree supports under the cross-arms and hook tips. Python source with the

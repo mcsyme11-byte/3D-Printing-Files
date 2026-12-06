@@ -7,7 +7,7 @@ Needs numpy, trimesh and manifold3d (pip install numpy trimesh manifold3d).
 
 Run:  python3 line-work-miniatures.py
 Writes to ../print/: tower.3mf, hook-ladder.3mf (ladder A), platform.3mf (platform B), line-work-set.3mf (all three
-on one plate) and line-work-scene.stl (everything assembled, which the gallery draws). Ladder B and C and
+on one plate, one run) and line-work-scene.stl (everything assembled, which the gallery draws). Ladder B and C and
 platform A and C stay in this file as alternatives.
 
 (c) 2026 Malcolm Syme · mcsyme11@gmail.com · CC BY-NC 4.0
@@ -271,12 +271,24 @@ def scene():
     return trimesh.util.concatenate(parts)
 
 
+PLATE = 256.0   # Bambu Lab A1 build plate, mm
+
+
 def write_3mf(objects, path):
-    """objects: list of (name, mesh, (x, y)) placed on one plate."""
-    res, items = [], []
-    for i, (name, mesh, (dx, dy)) in enumerate(objects, start=1):
+    """objects: list of (name, mesh, (x, y)) laid out on one plate; the layout is centred on the A1's
+    256 x 256 mm plate so Bambu Studio opens it ready to print."""
+    placed = []
+    for name, mesh, (dx, dy) in objects:
         m = mesh.copy()
         m.apply_translation((dx, dy, -m.bounds[0][2]))
+        placed.append((name, m))
+    lo = np.min([m.bounds[0] for _, m in placed], axis=0)
+    hi = np.max([m.bounds[1] for _, m in placed], axis=0)
+    shift = (PLATE / 2 - (lo[0] + hi[0]) / 2, PLATE / 2 - (lo[1] + hi[1]) / 2, 0)
+    res, items = [], []
+    for i, (name, m) in enumerate(placed, start=1):
+        m.apply_translation(shift)
+        assert m.bounds[0][0] >= 0 and m.bounds[0][1] >= 0 and m.bounds[1][0] <= PLATE and m.bounds[1][1] <= PLATE
         v = "\n".join(f'<vertex x="{x:.4f}" y="{y:.4f}" z="{z:.4f}"/>' for x, y, z in m.vertices)
         t = "\n".join(f'<triangle v1="{a}" v2="{b}" v3="{c}"/>' for a, b, c in m.faces)
         res.append(f'<object id="{i}" type="model" name="{name}">\n<mesh>\n<vertices>\n{v}\n</vertices>\n'
