@@ -2,6 +2,13 @@
 
 Every change to the project's documents and designs, newest first.
 
+## December 6, 2026
+
+- **New design: tree funnel v1** (`designs/tree-funnel/`): a funnel for watering a Christmas tree stand, 100 mm
+  tall with a 100 mm mouth and a 14 mm spout, air ridges on the spout and a hanging tab; prints upside down with no
+  supports. Python source, print-ready `.3mf`, an upright `.stl` for the gallery's picture, README with print
+  settings and `design.json`. Added to the README's Designs table and the Project Record.
+
 ## November 29, 2026
 
 - **Mini table print details:** printed in wood PLA in about 2 h, added to its README and `design.json` (shown on the

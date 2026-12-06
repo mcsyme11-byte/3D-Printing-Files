@@ -3,14 +3,15 @@
 Everything still to do. Nothing here is urgent: the developer works at his own pace. What has been done is in
 `CHANGELOG.md`, and the story is in `docs/HISTORY.md`.
 
-## Where things stand (November 29, 2026)
+## Where things stand (December 6, 2026)
 
 - The repository is set up in the shared format, with the mission patch, the licence (CC BY-NC 4.0), the wording
   check and the Project Record built by GitHub after every push.
 - The gallery tools are in (`dev/gallery/`, `.github/workflows/gallery.yml`): every design is checked and drawn for
-  the portfolio's 3D prints page. The gallery is live (GitHub Pages, Nov 29, 2026), with no designs yet.
+  the portfolio's 3D prints page. The gallery is live (GitHub Pages, Nov 29, 2026).
 - The work is split into two chats, Files/Repo and Designs.
 - The first design, the mini table (`designs/mini-table/`), is in and has been printed (Nov 29, 2026).
+- The second design, the tree funnel (`designs/tree-funnel/`), is designed and ready to print (Dec 6, 2026).
 
 ## Gallery
 
@@ -26,6 +27,8 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 
 ## Designs
 
+- [ ] **Tree funnel: print it.** Then set `"status": "printed"` and add the filament, print time, grams and a
+  photo to its README and `design.json` (Designs).
 - [ ] **Mini table: the rest of the print details.** The filament's weight in grams for its README, and a photo of
   the print for `images/`, when the developer has them (Designs).
 
