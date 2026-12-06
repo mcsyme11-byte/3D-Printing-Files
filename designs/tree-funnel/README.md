@@ -53,7 +53,7 @@ rewrites both print files.
 
 - **v1** (Dec 6, 2026): first version, 100 mm tall with a 40 mm spout and a 100 mm mouth; not printed.
 - **v2** (Dec 6, 2026): spout lengthened to 100 mm to reach under the lowest branches, cone reduced to a 60 mm mouth;
-  140 mm tall overall.
+  140 mm tall overall. Printed and in use (Dec 6, 2026).
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

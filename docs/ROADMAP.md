@@ -11,7 +11,7 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
   the portfolio's 3D prints page. The gallery is live (GitHub Pages, Nov 29, 2026).
 - The work is split into two chats, Files/Repo and Designs.
 - The first design, the mini table (`designs/mini-table/`), is in and has been printed (Nov 29, 2026).
-- The second design, the tree funnel (`designs/tree-funnel/`), is designed and ready to print (v2, Dec 6, 2026).
+- The second design, the tree funnel (`designs/tree-funnel/`), is printed and in use (v2, Dec 6, 2026).
 
 ## Gallery
 
@@ -27,8 +27,8 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 
 ## Designs
 
-- [ ] **Tree funnel: print it.** Then set `"status": "printed"` and add the filament, print time, grams and a
-  photo to its README and `design.json` (Designs).
+- [ ] **Tree funnel: print details** (optional). The filament, print time and grams for its README and
+  `design.json`, and a photo for `images/`, if the developer has them (Designs).
 - [ ] **Mini table: the rest of the print details.** The filament's weight in grams for its README, and a photo of
   the print for `images/`, when the developer has them (Designs).
 

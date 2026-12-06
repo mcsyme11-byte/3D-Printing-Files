@@ -4,6 +4,8 @@ Every change to the project's documents and designs, newest first.
 
 ## December 6, 2026
 
+- **Tree funnel v2 printed** and in use; marked as printed in its README, `design.json` and the README's Designs
+  table.
 - **Tree funnel v2:** spout lengthened from 40 mm to 100 mm to reach under the lowest branches, cone reduced from a
   100 mm to a 60 mm mouth; 86 × 66 × 140 mm overall, still no supports. Print files, README and `design.json` updated.
 - **New design: tree funnel v1** (`designs/tree-funnel/`): a funnel for watering a Christmas tree stand, 100 mm
