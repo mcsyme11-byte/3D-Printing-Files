@@ -15,7 +15,7 @@ update**, so it always matches the repository. Each chapter names the repository
 | | |
 |---|---|
 | **Developer** | Malcolm Syme · mcsyme11@gmail.com |
-| **Built with** | Claude (Anthropic) |
+| **Development** | Designed, directed and tested by the developer; code written with Claude (Anthropic), an AI coding assistant |
 | **Repository** | github.com/mcsyme11-byte/3D-Printing-Files (public) |
 | **Licence** | Designs and documents CC BY-NC 4.0; the name and patch are marks of the developer |
 | **Edition** | See the cover and Document control |

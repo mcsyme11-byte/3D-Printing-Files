@@ -353,8 +353,8 @@ function cover() {
     p([new D.TextRun({ text: `${longDate(X.date)}  ·  repository ${X.commit}  ·  ${X.count} recorded changes`, color: INK, size: 22 })], { spacing: { after: 280 } }),
     p([new D.TextRun({ text: 'Developer', color: BRASS, size: 18, characterSpacing: 100, allCaps: true })], { spacing: { after: 40 } }),
     p([new D.TextRun({ text: 'Malcolm Syme  ·  mcsyme11@gmail.com', color: INK, size: 22 })], { spacing: { after: 280 } }),
-    p([new D.TextRun({ text: 'Prepared with', color: BRASS, size: 18, characterSpacing: 100, allCaps: true })], { spacing: { after: 40 } }),
-    p([new D.TextRun({ text: 'Claude (Anthropic), from the project repository', color: INK, size: 22 })], { spacing: { after: 1200 } }),
+    p([new D.TextRun({ text: 'Compiled', color: BRASS, size: 18, characterSpacing: 100, allCaps: true })], { spacing: { after: 40 } }),
+    p([new D.TextRun({ text: 'Automatically, from the project repository', color: INK, size: 22 })], { spacing: { after: 1200 } }),
     p([new D.TextRun({ text: '© 2026 Malcolm Syme · mcsyme11@gmail.com. Public project record; see Part Logo, Credits and Licence for the licence.', color: MUTED, size: 16, italics: true })],
       { border: { top: { style: D.BorderStyle.SINGLE, size: 4, color: RULE, space: 8 } } }),
   ];

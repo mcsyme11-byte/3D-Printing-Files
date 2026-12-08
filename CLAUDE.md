@@ -93,3 +93,7 @@ brand/              the mission patch (master copy): patch/, export/, build_ms3d
 dev/                check_wording.py; gallery/ (build_gallery.py, render_design.py)
 .github/workflows/  project-record.yml, gallery.yml
 ```
+
+## Credit wording (decided Dec 8, 2026)
+
+The developer is credited with the idea, design, direction and testing of the work. AI assistance is stated once, plainly, where the project is credited (README, About page, Project Record): "the code is written with Claude, an AI coding assistant". Never "built with Claude" or "prepared with Claude", and no repeated AI credits elsewhere.

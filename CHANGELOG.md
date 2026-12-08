@@ -2,6 +2,12 @@
 
 Every change to the project's documents and designs, newest first.
 
+## December 8, 2026
+
+- **Credit wording:** the Project Record credits the developer with the design, direction and testing, and states the
+  AI assistance once (the code is written with Claude, an AI coding assistant); its cover reads "Compiled
+  automatically". The rule is in `CLAUDE.md`.
+
 ## December 6, 2026
 
 - **Line-work miniatures:** every print file now opens centred on the A1's 256 × 256 mm plate;
