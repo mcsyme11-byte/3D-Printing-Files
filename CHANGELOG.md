@@ -8,6 +8,14 @@ Every change to the project's documents and designs, newest first.
   AI assistance once (the code is written with Claude, an AI coding assistant); its cover reads "Compiled
   automatically". The rule is in `CLAUDE.md`.
 
+## December 18, 2026
+
+- **New design: name pegs v1** (`designs/name-pegs/`): personalised two-colour cribbage pegs, a raised name in
+  Poppins Bold on a matching base, with a 16 mm octagonal tapered pin that wedges about 10 mm into a standard 1/8 in
+  hole; prints flat with no supports, the colour changing once at 3.2 mm. Python source that makes a plate for any
+  name, an example plate ("Alex"), README with print settings and `design.json`. Added to the README's Designs table
+  and the Project Record.
+
 ## December 6, 2026
 
 - **Line-work miniatures:** every print file now opens centred on the A1's 256 × 256 mm plate;
