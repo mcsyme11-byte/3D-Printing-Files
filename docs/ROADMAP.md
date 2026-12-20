@@ -44,12 +44,6 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 - [ ] **Mini table: the rest of the print details.** The filament's weight in grams for its README, and a photo of
   the print for `images/`, when the developer has them (Designs).
 
-## Repository
-
-- [ ] **Branding check on the design folders:** once the Designs chat has added the patch and credit line to each
-  design's README and the credit comment to each source script (hand-off of Dec 20, 2026), remove the design-folder
-  exception from `branding()` in `dev/check_wording.py` (Files/Repo).
-
 ## Proposals (each needs the developer's go)
 
 - [ ] **Design check, the rest:** the gallery builder already checks `design.json` and the print file. Still open:

@@ -6,6 +6,8 @@ Every change to the project's documents and designs, newest first.
 
 ## December 20, 2026
 
+- **Branding check on every design:** the design READMEs and source scripts carry the patch and credit (commit
+  224956f), so `dev/check_wording.py` now checks the design folders too.
 - **Name pegs printed:** three plates of three pegs printed Dec 19, 2026; marked as printed in its README,
   `design.json` and the README's Designs table, with the sliced time and grams per plate. Print note added: both colours
   must be PLA, since PLA letters did not bond to a PETG base. The pin's fit in a real board is still to be tried.

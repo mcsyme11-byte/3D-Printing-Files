@@ -40,8 +40,7 @@ def files():
 
 
 # Documents that start with the patch and end with the credit line (CLAUDE.md, "Public-ready"; CMGitR repo-format).
-# Left out: the Project Record's own parts, hand-offs (kept word for word), and the design folders, whose READMEs the
-# Designs chat brings in line (hand-off of Dec 20, 2026); the template folder is checked.
+# Left out: the Project Record's own parts and hand-offs (kept word for word).
 PATCH = 'ms3d-patch-'
 CREDIT = '© 2026 Malcolm Syme · mcsyme11@gmail.com'
 BRAND_SKIP = {'docs/record/front.md', 'docs/record/glossary.md', 'docs/CLAUDE-PROJECT-SETUP.md'}
@@ -49,8 +48,6 @@ BRAND_SKIP = {'docs/record/front.md', 'docs/record/glossary.md', 'docs/CLAUDE-PR
 
 def branding(f, text):
     if not f.endswith('.md') or f in BRAND_SKIP or f.startswith('docs/handoffs/'):
-        return []
-    if f.startswith('designs/') and not f.startswith('designs/_template/'):
         return []
     out = []
     if PATCH not in text.split('\n', 1)[0]:

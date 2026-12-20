@@ -1,3 +1,6 @@
+Received 2026-12-20
+Done 2026-12-20: the design-folder exception removed from `branding()` in `dev/check_wording.py`.
+
 # Handoff, Dec 20, 2026: Designs to Files/Repo — design files branded
 
 ## Confirmed
