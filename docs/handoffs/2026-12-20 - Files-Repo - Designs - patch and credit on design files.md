@@ -1,3 +1,8 @@
+Received 2026-12-20
+
+Done 2026-12-20: patch line and credit line on the four design READMEs, credit comment on the four sources
+(commit 224956f); handoff back to Files/Repo written.
+
 # Handoff, Dec 20, 2026: Files/Repo to Designs — patch and credit on design files
 
 ## Confirmed
