@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Instructions for Claude working in this repo
 
 This repository is Malcolm Syme's **MS 3D Printing**: print-ready designs for a **Bambu Lab A1** (256 × 256 × 256 mm,
@@ -10,7 +12,9 @@ next and every pending to-do) and the latest file in `docs/handoffs/`, if any (i
 override older notes). The work lives in a Claude project named **MS 3-D** (`docs/CLAUDE-PROJECT-SETUP.md`).
 Also read the CMGitR baseline (mcsyme11-byte/CMGitR): README road plan, CORE-RULES.md, NO-AI-SLOP.md. This
 repository's own rules win, except that CMGitR's safety, privacy, confidentiality and accuracy rules are the
-minimum.
+minimum. **In every new clone,** run `sh dev/setup-workspace.sh` once (it switches on the commit check), and
+`sh dev/read-rules.sh` after every `git pull`: the commit check refuses a commit while `CLAUDE.md` has changed since
+it was last read, because the other chat may have added a rule.
 
 **Gallery:** after every push that changes a design, GitHub checks every design and publishes a list and a picture of
 each with GitHub Pages (`.github/workflows/gallery.yml`, `dev/gallery/`). The developer's portfolio reads
@@ -53,7 +57,10 @@ current. Only the PDF goes on GitHub, no `.docx`.
 - **Public-ready by default:** no personal details in documents, code or design files (no home addresses, PC or user
   names, personal paths, or family details); use generic wording. **Exception: always keep "Malcolm Syme" and
   mcsyme11@gmail.com as the developer, copyright and contact credit**, in the form
-  `© 2026 Malcolm Syme · mcsyme11@gmail.com`.
+  `© 2026 Malcolm Syme · mcsyme11@gmail.com`. **Every Markdown document** starts with the patch (copy the first line
+  of `docs/ROADMAP.md`, with the path fixed) and ends with that credit line; **every code file** starts with a credit
+  comment, `# MS 3D Printing · <what the file is> · © 2026 Malcolm Syme · mcsyme11@gmail.com` (after a `#!` line,
+  if any). Hand-offs keep their own form. `dev/check_wording.py` checks the documents.
 - **Licence (decided Nov 29, 2026):** designs and documents are CC BY-NC 4.0; the name, the patch and the tools are
   not covered (`LICENSE.md`).
 - **Look:** the "old money" look shared with the developer's other projects (navy, brass, cream, serif type). New
@@ -71,8 +78,9 @@ current. Only the PDF goes on GitHub, no `.docx`.
 
 The work is split into two chats in the MS 3-D project (decided Nov 29, 2026; the text is in
 `docs/CLAUDE-PROJECT-SETUP.md`). A chat changes only what it owns and writes work for the other into a hand-off
-(`docs/handoffs/`, `YYYY-MM-DD - <chat> - <topic>.md`, with hyphens for slashes). Roadmap, change log and history
-are shared.
+(`docs/handoffs/`, `YYYY-MM-DD - <from chat> - <to chat> - <topic>.md`, with hyphens for slashes; CMGitR
+`HANDOFFS.md`). A hand-off received is marked `Received YYYY-MM-DD` at the top, and `Done YYYY-MM-DD: <what>` when
+finished. Roadmap, change log and history are shared.
 
 | Chat | Owns |
 |---|---|
@@ -93,10 +101,14 @@ every push.
 designs/            one folder per design (source/, print/, images/, README.md, design.json); _template/ to copy
 docs/               ROADMAP, HISTORY, PROJECT-NOTES, CLAUDE-PROJECT-SETUP, handoffs/, record/, the Project Record PDF
 brand/              the mission patch (master copy): patch/, export/, build_ms3d_patch.py
-dev/                check_wording.py; gallery/ (build_gallery.py, render_design.py)
+dev/                check_wording.py, read-rules.sh, setup-workspace.sh; gallery/ (build_gallery.py, render_design.py)
+.githooks/          pre-commit (the commit check)
 .github/workflows/  project-record.yml, gallery.yml
 ```
 
 ## Credit wording (decided Dec 8, 2026)
 
 The developer is credited with the idea, design, direction and testing of the work. AI assistance is stated once, plainly, where the project is credited (README, About page, Project Record): "the code is written with Claude, an AI coding assistant". Never "built with Claude" or "prepared with Claude", and no repeated AI credits elsewhere.
+
+---
+© 2026 Malcolm Syme · mcsyme11@gmail.com

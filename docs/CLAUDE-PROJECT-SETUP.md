@@ -1,3 +1,5 @@
+<p align="center"><img src="../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Claude project setup
 
 How MS 3D Printing's work is set up as a Claude project, and the exact text in it.

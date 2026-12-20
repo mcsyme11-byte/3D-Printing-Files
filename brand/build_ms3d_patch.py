@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# MS 3D Printing · the patch drawing script · © 2026 Malcolm Syme · mcsyme11@gmail.com
 """Draws the MS 3D Printing mission patch (the 3D-Printing-Files repository).
 
 It belongs to the same family as the developer's other mission patches: the brass rim and stitching, the project's

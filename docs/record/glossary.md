@@ -23,3 +23,6 @@
 | **Slicer** | Software that cuts a model into layers and makes the G-code. |
 | **STEP** | A standard CAD exchange format (`.step`, `.stp`) that keeps exact geometry. |
 | **Support** | Temporary material printed under overhangs, removed after printing. |
+
+---
+© 2026 Malcolm Syme · mcsyme11@gmail.com

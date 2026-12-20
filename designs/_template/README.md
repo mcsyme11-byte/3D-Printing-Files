@@ -1,3 +1,5 @@
+<p align="center"><img src="../../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # <Design name>
 
 Short description of what this part is and what it's for.

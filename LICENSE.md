@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Licence
 
 Copyright (c) 2026 Malcolm Syme (mcsyme11@gmail.com).
@@ -26,3 +28,6 @@ The full legal code is at https://creativecommons.org/licenses/by-nc/4.0/legalco
 - **The Gelasio font**, used to outline the patch's lettering, is under the SIL Open Font License.
 
 Decided Nov 29, 2026.
+
+---
+© 2026 Malcolm Syme · mcsyme11@gmail.com

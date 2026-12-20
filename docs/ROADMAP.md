@@ -1,3 +1,5 @@
+<p align="center"><img src="../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # MS 3D Printing — Roadmap
 
 Everything still to do. Nothing here is urgent: the developer works at his own pace. What has been done is in
@@ -42,15 +44,19 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 - [ ] **Mini table: the rest of the print details.** The filament's weight in grams for its README, and a photo of
   the print for `images/`, when the developer has them (Designs).
 
+## Repository
+
+- [ ] **Branding check on the design folders:** once the Designs chat has added the patch and credit line to each
+  design's README and the credit comment to each source script (hand-off of Dec 20, 2026), remove the design-folder
+  exception from `branding()` in `dev/check_wording.py` (Files/Repo).
+
 ## Proposals (each needs the developer's go)
 
 - [ ] **Design check, the rest:** the gallery builder already checks `design.json` and the print file. Still open:
   a filled-in README, a file in `source/`, no G-code, and no file near GitHub's 100 MB limit.
 - [ ] **Designs table** in the main `README.md`, generated from the design folders (`design.json`).
-- [ ] **Branding check** (`dev/brand.py`, as in the Airport-Scenery repository): every README opens with the patch
-  or ends with the credit line.
-- [ ] **Check before every push** (`.githooks/pre-push`, as in the NASA-ESA-Data-and-API-Projects repository): the
-  wording check and the gallery check run before a push leaves the workspace, not only on GitHub.
+- [ ] **Gallery check before every commit:** the commit check (`.githooks/pre-commit`) runs the wording check since
+  Dec 20, 2026; `python3 dev/gallery/build_gallery.py --check` could run there too, when a design file is staged.
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

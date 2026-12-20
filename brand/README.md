@@ -1,3 +1,5 @@
+<p align="center"><img src="../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # MS 3D Printing logo
 
 MS 3D Printing's logo is its **mission patch**: a print head's nozzle over a layered block, inside a green inner ring
@@ -46,5 +48,8 @@ Use the PNG nearest above the size shown, for example the 256 px file shown at 1
 
 ## Credit
 
-© 2026 Malcolm Syme · mcsyme11@gmail.com. "MS 3D Printing" and its patch are marks of Malcolm Syme. They are not covered
-by the Creative Commons licence on the designs (`LICENSE.md`).
+"MS 3D Printing" and its patch are marks of Malcolm Syme. They are not covered by the Creative Commons licence on the
+designs (`LICENSE.md`).
+
+---
+© 2026 Malcolm Syme · mcsyme11@gmail.com

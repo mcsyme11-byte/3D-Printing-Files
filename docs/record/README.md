@@ -1,3 +1,5 @@
+<p align="center"><img src="../../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Project Record
 
 **`docs/MS 3D Printing - Project Record.pdf`** is the whole of MS 3D Printing in one document: where it stands, the

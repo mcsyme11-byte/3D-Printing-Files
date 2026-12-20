@@ -1,9 +1,14 @@
+<p align="center"><img src="../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Project notes
 
 Decisions, conventions and tools. Dated facts; newest at the top of each section.
 
 ## Decisions
 
+- **Decided Dec 20, 2026:** every Markdown document starts with the patch and ends with the credit line, every code
+  file starts with a credit comment, and a commit check (`.githooks/pre-commit`) refuses a commit while `CLAUDE.md`
+  is unread since its last change; both follow CMGitR (`modules/repo-format.md`, `modules/checks/`).
 - **Decided Dec 20, 2026:** the project follows the CMGitR baseline (mcsyme11-byte/CMGitR, private). Its safety,
   privacy, confidentiality and accuracy rules are the minimum; on everything else, this repository's rules win. The
   Project Record's cover band is Umber (`3B2616`).

@@ -1,20 +1,23 @@
+<p align="center"><img src="brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Change log
 
 Every change to the project's documents and designs, newest first.
 
 ## December 20, 2026
 
+- **Branding on every document:** the patch on the first line and `© 2026 Malcolm Syme · mcsyme11@gmail.com` as the
+  last line of every repository document (design READMEs follow from the Designs chat); a credit comment in
+  `brand/build_ms3d_patch.py`. `dev/check_wording.py` now checks both, and takes `--files`.
+- **Commit check:** `.githooks/pre-commit`, `dev/read-rules.sh` and `dev/setup-workspace.sh`, adapted from CMGitR's
+  checks template: no commit while `CLAUDE.md` is unread since its last change, or while the staged files fail the
+  wording check.
+- **Change log** sections put back in newest-first order (December 8 was above December 19).
 - **CMGitR adopted:** `CLAUDE.md` and `docs/CLAUDE-PROJECT-SETUP.md` point to the CMGitR baseline
   (mcsyme11-byte/CMGitR); its safety, privacy, confidentiality and accuracy rules are the minimum, and this
   repository's own rules win on everything else.
 - **Project Record cover colour:** Umber (`3B2616`), from CMGitR's `modules/project-record/COLOURS.md`; the rest of
   the record keeps the shared navy and brass.
-
-## December 8, 2026
-
-- **Credit wording:** the Project Record credits the developer with the design, direction and testing, and states the
-  AI assistance once (the code is written with Claude, an AI coding assistant); its cover reads "Compiled
-  automatically". The rule is in `CLAUDE.md`.
 
 ## December 19, 2026
 
@@ -29,6 +32,12 @@ Every change to the project's documents and designs, newest first.
   hole; prints flat with no supports, the colour changing once at 3.2 mm. Python source that makes a plate for any
   name, an example plate ("Alex"), README with print settings and `design.json`. Added to the README's Designs table
   and the Project Record.
+
+## December 8, 2026
+
+- **Credit wording:** the Project Record credits the developer with the design, direction and testing, and states the
+  AI assistance once (the code is written with Claude, an AI coding assistant); its cover reads "Compiled
+  automatically". The rule is in `CLAUDE.md`.
 
 ## December 6, 2026
 
@@ -79,3 +88,6 @@ Every change to the project's documents and designs, newest first.
 - **Credit line** changed everywhere to `© 2026 Malcolm Syme · mcsyme11@gmail.com`.
 - **Repository set up:** design folder template (`designs/_template/`), printer reference, `.gitignore` (no sliced
   G-code) and `.gitattributes` (3D files as binary).
+
+---
+© 2026 Malcolm Syme · mcsyme11@gmail.com
