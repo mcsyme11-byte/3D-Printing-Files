@@ -1,3 +1,4 @@
+# MS 3D Printing · the name pegs source · © 2026 Malcolm Syme · mcsyme11@gmail.com
 """
 Name pegs: personalised cribbage pegs (MS 3D Printing).
 

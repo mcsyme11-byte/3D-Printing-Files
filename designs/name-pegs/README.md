@@ -1,3 +1,5 @@
+<p align="center"><img src="../../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Name pegs
 
 Personalised cribbage pegs: a name in raised letters on a base of the same outline, with a tapered pin that fits a
@@ -34,30 +36,35 @@ particular order are not kept in this repository.
 
 | Setting | Value |
 |---|---|
-| Filament | PLA: filament 1 the peg colour, filament 2 the letter colour |
+| Filament | PLA for both colours: filament 1 the peg colour, filament 2 the letter colour |
 | Nozzle | 0.4 mm |
 | Layer height | 0.20 mm (the colour change falls exactly on the 3.2 mm layer) |
 | Walls | 2 |
 | Infill | 15% |
 | Supports | None |
 | Orientation | Flat, as saved in the `.3mf` |
-| Est. time / material | About 1–1.5 g of filament per peg |
+| Est. time / material | About 20–22 min and 3.9–4.6 g per plate of three, including the colour-change purge (Bambu Studio estimate) |
 
 **Colours:** each peg is one object with two parts. On opening, check in the object list that each peg's
 "letters" part is on the letter colour's filament; if it is not, select the letters parts and set their filament.
 Because every letter sits above 3.2 mm and everything below is base, the printer changes filament once per plate.
+
+**Both colours must be PLA.** PLA letters do not bond to a PETG base: on a plate printed with an orange PETG base and
+white PLA letters, the letters lifted off and tangled while the bases printed cleanly. Bambu Studio sliced that
+combination without a warning. Plates printed with Bambu PLA Metal (blue) or a copper PLA base and Bambu PLA Aero
+(white) letters printed cleanly.
 
 ## Checks
 
 - Fits the build plate: about 42–50 mm per peg; a plate of three is up to about 50 × 54 mm.
 - Thinnest feature: letter strokes at least 1.8 mm; base border 1.2 mm; every wall is at least 0.8 mm.
 - Overhang: none past 45°; no supports.
-- Fit: the pin wedges in a 1/8 in hole about 10 mm deep (measured on the model).
+- Fit: the pin wedges in a 1/8 in hole about 10 mm deep (measured on the model; not yet tried in a real board).
 - Each part is a closed (watertight) mesh and each base is one solid piece, so it slices cleanly.
 
 ## Versions
 
-- **v1** (Dec 18, 2026): first version.
+- **v1** (Dec 18, 2026): first version; printed Dec 19, 2026 (three plates of three pegs).
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

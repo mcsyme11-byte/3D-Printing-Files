@@ -16,8 +16,8 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 - The second design, the tree funnel (`designs/tree-funnel/`), is printed and in use (v2, Dec 6, 2026).
 - The third design, the line-work training miniatures (`designs/line-work-miniatures/`: a 1:100 tower, hook ladder
   and platform), is designed and ready to print (Dec 6, 2026).
-- The fourth design, name pegs (`designs/name-pegs/`: personalised two-colour cribbage pegs), is designed and ready
-  to print (Dec 18, 2026).
+- The fourth design, name pegs (`designs/name-pegs/`: personalised two-colour cribbage pegs), is printed
+  (Dec 19, 2026).
 
 ## Gallery
 
@@ -33,8 +33,8 @@ Everything still to do. Nothing here is urgent: the developer works at his own p
 
 ## Designs
 
-- [ ] **Name pegs: print a first set.** Check the pin's fit in a real 1/8 in hole, then set `"status": "printed"` and
-  add the print time, grams and a photo to the README and `design.json` (Designs).
+- [ ] **Name pegs: fit and photo.** Try the pin in a real 1/8 in cribbage hole and record the result, and add a photo
+  of the printed pegs to `images/` (Designs).
 - [ ] **Line-work miniatures: print them.** Then set `"status": "printed"` and add the filament, print times,
   grams and a photo to the README and `design.json` (Designs).
 - [ ] **Line-work miniatures: cross-arms as separate parts** (optional, needs the developer's go): split the arms off

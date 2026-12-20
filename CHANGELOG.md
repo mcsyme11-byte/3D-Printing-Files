@@ -6,6 +6,11 @@ Every change to the project's documents and designs, newest first.
 
 ## December 20, 2026
 
+- **Name pegs printed:** three plates of three pegs printed Dec 19, 2026; marked as printed in its README,
+  `design.json` and the README's Designs table, with the sliced time and grams per plate. Print note added: both colours
+  must be PLA, since PLA letters did not bond to a PETG base. The pin's fit in a real board is still to be tried.
+- **Design files branded:** the four design READMEs now start with the patch, and their Python sources start with a
+  credit comment, as decided Dec 20, 2026. No geometry changed.
 - **Branding on every document:** the patch on the first line and `© 2026 Malcolm Syme · mcsyme11@gmail.com` as the
   last line of every repository document (design READMEs follow from the Designs chat); a credit comment in
   `brand/build_ms3d_patch.py`. `dev/check_wording.py` now checks both, and takes `--files`.

@@ -1,3 +1,5 @@
+<p align="center"><img src="../../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Mini table
 
 A miniature round pedestal table for a playhouse: a round top on a single post with a small round foot, printed as

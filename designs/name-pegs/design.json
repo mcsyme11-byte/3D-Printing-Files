@@ -1,10 +1,11 @@
 {
   "name": "Name pegs",
   "summary": "Personalised two-colour cribbage pegs: a raised name on a tapered pin that fits standard 1/8 in holes.",
-  "status": "designed",
+  "status": "printed",
   "date": "2026-12-18",
   "version": "v1",
   "model": "print/alex-pegs.3mf",
   "filament": "PLA, two colours",
-  "layer_mm": 0.2
+  "layer_mm": 0.2,
+  "print_time": "About 21 min a plate"
 }

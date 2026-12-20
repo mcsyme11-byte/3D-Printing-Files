@@ -1,3 +1,4 @@
+# MS 3D Printing · the mini table source · © 2026 Malcolm Syme · mcsyme11@gmail.com
 """
 Mini table v1: a miniature round pedestal table (MS 3D Printing)
 Target printer: Bambu Lab A1, PLA or PETG.

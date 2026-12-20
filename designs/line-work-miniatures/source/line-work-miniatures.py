@@ -1,3 +1,4 @@
+# MS 3D Printing · the line-work miniatures source · © 2026 Malcolm Syme · mcsyme11@gmail.com
 """
 Line-work training miniatures (MS 3D Printing): a lattice transmission tower, hook ladders and insulated platforms,
 all at one scale, for showing helicopter line-work ideas. Not official equipment; general shapes only.

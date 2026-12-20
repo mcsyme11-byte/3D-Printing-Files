@@ -1,3 +1,5 @@
+<p align="center"><img src="../../brand/export/ms3d-patch-128.png" width="96" height="96" alt="MS 3D Printing mission patch"></p>
+
 # Line-work training miniatures
 
 A set of 1:100 miniatures for showing, in general terms, how a helicopter crew works on a high-voltage line: a

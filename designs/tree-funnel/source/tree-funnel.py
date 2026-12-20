@@ -1,3 +1,4 @@
+# MS 3D Printing · the tree funnel source · © 2026 Malcolm Syme · mcsyme11@gmail.com
 """
 Tree funnel v2: a funnel for watering a Christmas tree stand (MS 3D Printing)
 Target printer: Bambu Lab A1, PLA or PETG.
