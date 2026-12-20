@@ -67,6 +67,7 @@ def text_shape(name):
     s = CAP_H / cap
     shape = shapely_scale(shape, s)
     shape = shape.buffer(-LETTER_R, join_style="round").buffer(LETTER_R, join_style="round")
+    shape = shape.simplify(0.005, preserve_topology=True)   # drop micro-edges far below print resolution
     minx = shape.bounds[0]
     return shapely_translate(shape, -minx, 0)
 
@@ -125,7 +126,7 @@ def peg(name):
     outline = unary_union([letters.buffer(RIM, join_style="round"), spine])
     outline = outline.buffer(1.0, join_style="round").buffer(-1.0, join_style="round")   # close small notches
     assert outline.geom_type == "Polygon", "base is not one piece"
-    outline = Polygon(outline.exterior)                     # solid base, no holes
+    outline = Polygon(outline.exterior).simplify(0.005, preserve_topology=True)   # solid base, no holes
     # move so the pin tip is at x = 0
     shift = PIN_LEN - outline.bounds[0]
     outline = shapely_translate(outline, shift, 0)
@@ -151,7 +152,7 @@ def min_stroke(shape):
     return round(w, 2)
 
 
-def write_3mf(pegs, path, title):
+def write_3mf(pegs, path, title, base_note="", letter_note=""):
     """pegs: list of (label, base, letters). One object per peg, two parts each:
     part 1 the base (filament 1, the peg colour), part 2 the letters (filament 2, white).
     Laid out in a column, centred on the A1 plate."""
@@ -167,23 +168,23 @@ def write_3mf(pegs, path, title):
     shift = np.array([PLATE / 2 - (lo[0] + hi[0]) / 2, PLATE / 2 - (lo[1] + hi[1]) / 2, 0])
 
     def mesh_xml(m):
-        v = "\n".join(f'<vertex x="{a:.4f}" y="{b:.4f}" z="{c:.4f}"/>' for a, b, c in m.vertices + shift)
+        v = "\n".join(f'<vertex x="{a:.5f}" y="{b:.5f}" z="{c:.5f}"/>' for a, b, c in m.vertices + shift)
         f = "\n".join(f'<triangle v1="{a}" v2="{b}" v3="{c}"/>' for a, b, c in m.faces)
         return f"<mesh>\n<vertices>\n{v}\n</vertices>\n<triangles>\n{f}\n</triangles>\n</mesh>"
 
     objs, items, cfg, oid = [], [], [], 1
     for label, b, t in placed:
         b_id, t_id, p_id = oid, oid + 1, oid + 2
-        objs.append(f'<object id="{b_id}" type="model" name="{label} base">{mesh_xml(b)}</object>')
-        objs.append(f'<object id="{t_id}" type="model" name="{label} letters">{mesh_xml(t)}</object>')
+        objs.append(f'<object id="{b_id}" type="model" name="{label} base{base_note}">{mesh_xml(b)}</object>')
+        objs.append(f'<object id="{t_id}" type="model" name="{label} letters{letter_note}">{mesh_xml(t)}</object>')
         objs.append(f'<object id="{p_id}" type="model" name="{label}"><components>'
                     f'<component objectid="{b_id}"/><component objectid="{t_id}"/></components></object>')
         items.append(f'<item objectid="{p_id}"/>')
         cfg.append(f'<object id="{p_id}">\n<metadata key="name" value="{label}"/>\n'
                    f'<metadata key="extruder" value="1"/>\n'
-                   f'<part id="{b_id}" subtype="normal_part">\n<metadata key="name" value="{label} base"/>\n'
+                   f'<part id="{b_id}" subtype="normal_part">\n<metadata key="name" value="{label} base{base_note}"/>\n'
                    f'<metadata key="extruder" value="1"/>\n</part>\n'
-                   f'<part id="{t_id}" subtype="normal_part">\n<metadata key="name" value="{label} letters"/>\n'
+                   f'<part id="{t_id}" subtype="normal_part">\n<metadata key="name" value="{label} letters{letter_note}"/>\n'
                    f'<metadata key="extruder" value="2"/>\n</part>\n</object>')
         oid += 3
     model = ('<?xml version="1.0" encoding="UTF-8"?>\n'

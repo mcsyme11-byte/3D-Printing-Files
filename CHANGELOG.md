@@ -8,6 +8,12 @@ Every change to the project's documents and designs, newest first.
   AI assistance once (the code is written with Claude, an AI coding assistant); its cover reads "Compiled
   automatically". The rule is in `CLAUDE.md`.
 
+## December 19, 2026
+
+- **Name pegs:** outlines are simplified by 0.005 mm to remove micro-edges from the font, which could round into
+  zero-area triangles in the print file; coordinates are written to 0.00001 mm; part names can carry a filament note.
+  Same shape and size.
+
 ## December 18, 2026
 
 - **New design: name pegs v1** (`designs/name-pegs/`): personalised two-colour cribbage pegs, a raised name in
