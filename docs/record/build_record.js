@@ -63,6 +63,7 @@ const LEFT_OUT = [
 
 // ------------------------------------------------------------------------------------------------ look
 // the shared "old money" look: navy, brass and cream
+const COVER = '3B2616'; // MS 3D Printing's cover colour: Umber (CMGitR modules/project-record/COLOURS.md)
 const NAVY = '141B26', NAVY2 = '24314A', BRASS = '9A7A3C', BRASS_SOFT = 'E8DDC4', INK = '1D222B', MUTED = '5E6775', ZEBRA = 'F7F4EC', CODEBG = 'F3F1EA', RULE = 'C8B58A';
 const SERIF = 'Georgia', MONO = 'Consolas';
 const PAGE_W = 12240, PAGE_H = 15840, MARGIN = 1300, CONTENT_W = PAGE_W - 2 * MARGIN;
@@ -333,13 +334,13 @@ function longDate(iso) {
 
 const COVER_PATCH = path.join(ROOT, 'brand/export/ms3d-patch-512.png');
 function cover() {
-  const band = (text, opts) => new D.Paragraph({ shading: { type: D.ShadingType.CLEAR, fill: NAVY, color: 'auto' }, indent: { left: -MARGIN, right: -MARGIN }, ...opts,
+  const band = (text, opts) => new D.Paragraph({ shading: { type: D.ShadingType.CLEAR, fill: COVER, color: 'auto' }, indent: { left: -MARGIN, right: -MARGIN }, ...opts,
     children: text ? [new D.TextRun(text)] : [] });
   const p = (children, opts = {}) => new D.Paragraph({ ...opts, children });
   return [
     band('', { spacing: { before: 0, after: 0, line: 240, lineRule: D.LineRuleType.AUTO } }),
-    // the MS 3D Printing patch (brand/), centred in the navy band; left blank until brand/export/ has it
-    new D.Paragraph({ shading: { type: D.ShadingType.CLEAR, fill: NAVY, color: 'auto' }, indent: { left: -MARGIN, right: -MARGIN },
+    // the MS 3D Printing patch (brand/), centred in the cover band (COVER); left blank until brand/export/ has it
+    new D.Paragraph({ shading: { type: D.ShadingType.CLEAR, fill: COVER, color: 'auto' }, indent: { left: -MARGIN, right: -MARGIN },
       alignment: D.AlignmentType.CENTER, spacing: { before: 240, after: 240 },
       children: fs.existsSync(COVER_PATCH) ? [new D.ImageRun({ type: 'png', data: fs.readFileSync(COVER_PATCH),
         transformation: { width: 132, height: 132 }, altText: { title: 'MS 3D Printing', description: 'MS 3D Printing mission patch', name: 'MS 3D Printing patch' } })] : [] }),

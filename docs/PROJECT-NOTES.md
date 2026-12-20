@@ -4,6 +4,9 @@ Decisions, conventions and tools. Dated facts; newest at the top of each section
 
 ## Decisions
 
+- **Decided Dec 20, 2026:** the project follows the CMGitR baseline (mcsyme11-byte/CMGitR, private). Its safety,
+  privacy, confidentiality and accuracy rules are the minimum; on everything else, this repository's rules win. The
+  Project Record's cover band is Umber (`3B2616`).
 - **Decided Nov 29, 2026:** the developer's portfolio shows every design on a 3D prints page that fills itself in.
   After every push that changes a design, GitHub checks every design, draws its picture from its print file and
   publishes a list and the pictures with GitHub Pages (`dev/gallery/`, `.github/workflows/gallery.yml`); the

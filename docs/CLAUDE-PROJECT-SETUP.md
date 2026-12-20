@@ -18,7 +18,7 @@ This chat will be used to design 3D-printed structures. Ready to print immediate
 
 **Chats** (decided Nov 29, 2026): **Files/Repo** and **Designs**.
 
-**Instructions** (pasted Nov 29, 2026; paste all of this)
+**Instructions** (pasted Nov 29, 2026; CMGitR line added Dec 20, 2026; paste all of this)
 
 ```
 MS 3D Printing is Malcolm Syme's collection of 3D-printed designs, made to
@@ -33,6 +33,10 @@ override older notes). The repo is the source of truth for the designs,
 decisions and the to-do list. docs/MS 3D Printing - Project Record.pdf is the
 whole project in one document; GitHub rebuilds it after every push, so never
 build or commit it by hand.
+
+Also read the CMGitR baseline (mcsyme11-byte/CMGitR): README road plan,
+CORE-RULES.md, NO-AI-SLOP.md. This repository's own rules win, except that
+CMGitR's safety, privacy, confidentiality and accuracy rules are the minimum.
 
 Chats (each one changes only what it owns):
 - Files/Repo: the repository itself - structure, CLAUDE.md, README.md, roadmap,

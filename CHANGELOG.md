@@ -2,6 +2,14 @@
 
 Every change to the project's documents and designs, newest first.
 
+## December 20, 2026
+
+- **CMGitR adopted:** `CLAUDE.md` and `docs/CLAUDE-PROJECT-SETUP.md` point to the CMGitR baseline
+  (mcsyme11-byte/CMGitR); its safety, privacy, confidentiality and accuracy rules are the minimum, and this
+  repository's own rules win on everything else.
+- **Project Record cover colour:** Umber (`3B2616`), from CMGitR's `modules/project-record/COLOURS.md`; the rest of
+  the record keeps the shared navy and brass.
+
 ## December 8, 2026
 
 - **Credit wording:** the Project Record credits the developer with the design, direction and testing, and states the

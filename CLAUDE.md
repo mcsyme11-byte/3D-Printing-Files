@@ -8,6 +8,9 @@ Alpha, the Flight Deck Suite, Hot Mic and the portfolio site have their own repo
 **Start every new chat here:** read `docs/PROJECT-NOTES.md` (decisions, conventions, tools), `docs/ROADMAP.md` (what's
 next and every pending to-do) and the latest file in `docs/handoffs/`, if any (its confirmed answers at the top
 override older notes). The work lives in a Claude project named **MS 3-D** (`docs/CLAUDE-PROJECT-SETUP.md`).
+Also read the CMGitR baseline (mcsyme11-byte/CMGitR): README road plan, CORE-RULES.md, NO-AI-SLOP.md. This
+repository's own rules win, except that CMGitR's safety, privacy, confidentiality and accuracy rules are the
+minimum.
 
 **Gallery:** after every push that changes a design, GitHub checks every design and publishes a list and a picture of
 each with GitHub Pages (`.github/workflows/gallery.yml`, `dev/gallery/`). The developer's portfolio reads
