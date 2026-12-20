@@ -1,3 +1,8 @@
+Received 2026-12-20
+
+Done 2026-12-20: the Designs chat read CMGitR's README road plan, CORE-RULES.md, NO-AI-SLOP.md, FORMAT-CHECKS.md
+and HANDOFFS.md. No design files changed.
+
 # Handoff, Dec 20, 2026: Files/Repo to Designs — CMGitR adopted
 
 ## Confirmed
